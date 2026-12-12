@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+dataset/users.csv
+dataset/student_history.csv
+.streamlit/secrets.toml
